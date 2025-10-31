@@ -1,0 +1,9 @@
+You're looking to learn about data types for React. 
+
+The topic of data types is introduced in your Sigma web development course, specifically in Video 003 titled "Introduction to Code Sandbox and the Structure of the Module". You can find this video by going straight to that number.
+
+In this video, you'll start at around the 12.76-second mark, where the instructor mentions React development with mind, implying you need a foundation in React to dive into data types. However, more detailed information on data types isn't covered until later segments of the module.
+
+If your interest lies specifically with datatypes for React or how they're implemented within the framework, I'd recommend continuing through the videos as they delve deeper into these topics over subsequent lessons.
+
+Would you like some guidance navigating further in the course?
